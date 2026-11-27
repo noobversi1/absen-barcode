@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#dcfce7"/>
+  <circle cx="100" cy="75" r="36" fill="#16a34a"/>
+  <path d="M38 185 C38 135, 162 135, 162 185" fill="#15803d"/>
+  <text x="100" y="192" font-family="Arial" font-size="14" fill="#ffffff" text-anchor="middle">GURU 01</text>
+</svg>
