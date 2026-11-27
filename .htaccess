@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# Mengarahkan url_absen/hash ke file hash.php
+RewriteRule ^hash/?$ hash.php [L,QSA]
